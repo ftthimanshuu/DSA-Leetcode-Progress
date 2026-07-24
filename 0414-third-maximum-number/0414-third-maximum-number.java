@@ -1,38 +1,21 @@
 class Solution {
-    public int thirdMax(int[] arr) {
-        // Use Long objects initialized to null to safely handle Integer.MIN_VALUE
-        Long largest = null;
-        Long second = null;
-        Long third = null;
+    public int thirdMax(int[] nums) {
+        long max = Long.MIN_VALUE;
+        long secondMax = Long.MIN_VALUE;
+        long thirdMax = Long.MIN_VALUE;
 
-        for (int i = 0; i < arr.length; i++) {
-            long current = arr[i];
-
-            // Skip duplicates to find strictly distinct maximums
-            if ((largest != null && current == largest) || 
-                (second != null && current == second) || 
-                (third != null && current == third)) {
-                continue;
-            }
-
-            // Your core shift logic, updated for Long object handling
-            if (largest == null || current > largest) {
-                third = second;
-                second = largest;
-                largest = current;
-            } else if (second == null || current > second) {
-                third = second;
-                second = current;
-            } else if (third == null || current > third) {
-                third = current;
+        for(int num : nums){
+            if(num > max){
+                thirdMax = secondMax;
+                secondMax = max;
+                max = num;
+            }else if(num > secondMax && num!=max){
+                thirdMax = secondMax;
+                secondMax = num;
+            }else if(num > thirdMax && num!=secondMax && num!=max){
+                thirdMax = num;
             }
         }
-
-        // LeetCode rule: If third max doesn't exist, return the absolute maximum
-        if (third == null) {
-            return largest.intValue();
-        }
-
-        return third.intValue();
+        return thirdMax!=Long.MIN_VALUE?(int)thirdMax:(int)max;
     }
 }
