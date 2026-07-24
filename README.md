@@ -22,6 +22,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
@@ -31,10 +32,12 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
 |  |
@@ -51,4 +54,24 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
