@@ -17,12 +17,14 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0007-reverse-integer) |
+| [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -50,6 +52,7 @@ A repo make to document my DSA journey and progress
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 ## String Matching
 |  |
 | ------- |
