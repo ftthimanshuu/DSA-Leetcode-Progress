@@ -21,6 +21,7 @@ A repo make to document my DSA journey and progress
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -32,6 +33,7 @@ A repo make to document my DSA journey and progress
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sorting
 |  |
