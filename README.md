@@ -9,6 +9,7 @@ A repo make to document my DSA journey and progress
 | [0020-valid-parentheses](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0125-valid-palindrome) |
+| [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
 ## Stack
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A repo make to document my DSA journey and progress
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
 ## String Matching
 |  |
 | ------- |
