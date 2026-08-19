@@ -19,6 +19,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0007-reverse-integer](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 ## Array
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A repo make to document my DSA journey and progress
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -93,4 +95,20 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
