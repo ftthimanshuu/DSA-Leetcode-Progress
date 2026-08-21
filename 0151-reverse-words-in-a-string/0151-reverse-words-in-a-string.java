@@ -1,12 +1,16 @@
 class Solution {
     public String reverseWords(String str) {
         String[] arr = str.trim().split("\\s+");
-        StringBuilder sb = new StringBuilder();
-        for (int i = arr.length - 1; i >= 0; i--) {
-            sb.append(arr[i]);
-            sb.append(" ");
+        int left = 0;
+        int right = arr.length - 1;
+        while (left < right) {
+            String temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+            left++;
+            right--;
         }
 
-        return sb.toString().trim();
+        return new String (String.join(" ", arr));
     }
 }
