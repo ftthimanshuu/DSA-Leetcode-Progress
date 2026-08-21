@@ -11,6 +11,6 @@ class Solution {
             right--;
         }
 
-        return new String (String.join(" ", arr));
+        return String.join(" ", arr);
     }
 }
