@@ -118,6 +118,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0584-find-customer-referee](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0595-big-countries) |
+| [0626-exchange-seats](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0626-exchange-seats) |
 | [1683-invalid-tweets](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1757-recyclable-and-low-fat-products) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1978-employees-whose-manager-left-the-company) |
