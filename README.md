@@ -120,4 +120,5 @@ A repo make to document my DSA journey and progress
 | [0595-big-countries](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1757-recyclable-and-low-fat-products) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
