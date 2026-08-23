@@ -113,4 +113,8 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
