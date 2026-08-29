@@ -11,6 +11,7 @@ A repo make to document my DSA journey and progress
 | [0125-valid-palindrome](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Stack
 |  |
@@ -40,6 +41,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
+| [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Sorting
@@ -52,6 +54,7 @@ A repo make to document my DSA journey and progress
 ## Counting Sort
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
@@ -129,4 +132,8 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
