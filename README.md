@@ -11,6 +11,7 @@ A repo make to document my DSA journey and progress
 | [0125-valid-palindrome](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
+| [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Stack
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Sorting
 |  |
 | ------- |
@@ -52,6 +54,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -122,4 +125,8 @@ A repo make to document my DSA journey and progress
 | [1683-invalid-tweets](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1757-recyclable-and-low-fat-products) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1978-employees-whose-manager-left-the-company) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
