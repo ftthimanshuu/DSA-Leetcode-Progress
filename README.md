@@ -31,6 +31,7 @@ A repo make to document my DSA journey and progress
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
@@ -41,6 +42,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
@@ -48,6 +50,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
