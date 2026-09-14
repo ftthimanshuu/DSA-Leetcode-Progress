@@ -35,6 +35,7 @@ A repo make to document my DSA journey and progress
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
@@ -81,6 +82,7 @@ A repo make to document my DSA journey and progress
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -92,6 +94,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
@@ -145,6 +148,7 @@ A repo make to document my DSA journey and progress
 ## Bit Manipulation
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 ## Queue
 |  |
@@ -158,4 +162,12 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
