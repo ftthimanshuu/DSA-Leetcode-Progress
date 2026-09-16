@@ -29,6 +29,7 @@ A repo make to document my DSA journey and progress
 | ------- |
 | [0001-two-sum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -99,6 +100,7 @@ A repo make to document my DSA journey and progress
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0053-maximum-subarray) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -123,6 +125,7 @@ A repo make to document my DSA journey and progress
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0053-maximum-subarray) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 ## Minimax
 |  |
