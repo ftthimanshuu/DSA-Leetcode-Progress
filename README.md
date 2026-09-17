@@ -32,6 +32,7 @@ A repo make to document my DSA journey and progress
 | [0053-maximum-subarray](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
@@ -126,6 +127,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 ## Minimax
 |  |
