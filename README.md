@@ -42,6 +42,7 @@ A repo make to document my DSA journey and progress
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -64,6 +65,7 @@ A repo make to document my DSA journey and progress
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -87,6 +89,7 @@ A repo make to document my DSA journey and progress
 | [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String Matching
 |  |
