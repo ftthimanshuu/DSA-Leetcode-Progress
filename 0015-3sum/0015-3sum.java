@@ -5,6 +5,11 @@ class Solution {
         for (int i = 0; i < arr.length; i++) {
             int start = i + 1;
             int end = arr.length - 1;
+
+            if (i > 0 && arr[i] == arr[i - 1]) {
+                continue;
+            }
+
             while (start < end) {
 
                 int sum = arr[i] + arr[start] + arr[end];
