@@ -5,9 +5,9 @@ class Solution {
         int high = arr.length - 1;
         while (mid <= high) {
             if (arr[mid] == 0) {
-                int temp = arr[low];
-                arr[low] = arr[mid];
-                arr[mid] = temp;
+                int temp = arr[mid];
+                arr[mid] = arr[low];
+                arr[low] = temp;
                 low++;
                 mid++;
             } else if (arr[mid] == 1) {
