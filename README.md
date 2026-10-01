@@ -48,6 +48,7 @@ A repo make to document my DSA journey and progress
 | [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A repo make to document my DSA journey and progress
 | [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sorting
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
 |  |
 | ------- |
