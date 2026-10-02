@@ -47,6 +47,7 @@ A repo make to document my DSA journey and progress
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -74,6 +75,7 @@ A repo make to document my DSA journey and progress
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting Sort
 |  |
 | ------- |
@@ -120,6 +122,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Merge Sort
 |  |
 | ------- |
