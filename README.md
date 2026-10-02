@@ -51,6 +51,7 @@ A repo make to document my DSA journey and progress
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2706-buy-two-chocolates](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2706-buy-two-chocolates) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,6 +79,7 @@ A repo make to document my DSA journey and progress
 | [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2706-buy-two-chocolates](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2706-buy-two-chocolates) |
 ## Counting Sort
 |  |
 | ------- |
@@ -203,4 +205,8 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
+## Greedy
+|  |
+| ------- |
+| [2706-buy-two-chocolates](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2706-buy-two-chocolates) |
 <!---LeetCode Topics End-->
