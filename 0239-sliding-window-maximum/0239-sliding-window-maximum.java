@@ -1,0 +1,40 @@
+import java.util.ArrayDeque;
+import java.util.Deque;
+
+public class Solution {
+    public int[] maxSlidingWindow(int[] nums, int k) {
+        if (nums == null || nums.length == 0) return new int[0];
+        
+        int n = nums.length;
+        int[] result = new int[n - k + 1];
+        int ri = 0; // Result array index
+        
+        // Deque will store INDICES of elements
+        Deque<Integer> deque = new ArrayDeque<>();
+        
+        for (int i = 0; i < n; i++) {
+            // Step 1: Remove indices of elements out of the current window bounds
+            // The window spans from (i - k + 1) to i. Anything less than (i - k + 1) is old.
+            if (!deque.isEmpty() && deque.peekFirst() < i - k + 1) {
+                deque.pollFirst();
+            }
+            
+            // Step 2: Maintain monotonic decreasing order
+            // Remove elements from the back that are smaller than the current element nums[i]
+            while (!deque.isEmpty() && nums[deque.peekLast()] < nums[i]) {
+                deque.pollLast();
+            }
+            
+            // Step 3: Add current element's index to the back
+            deque.offerLast(i);
+            
+            // Step 4: If the window has reached size k, record the maximum
+            // The first window ends at index k - 1
+            if (i >= k - 1) {
+                result[ri++] = nums[deque.peekFirst()];
+            }
+        }
+        
+        return result;
+    }
+}
