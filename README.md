@@ -39,6 +39,7 @@ A repo make to document my DSA journey and progress
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
@@ -128,6 +129,7 @@ A repo make to document my DSA journey and progress
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Merge Sort
@@ -181,6 +183,7 @@ A repo make to document my DSA journey and progress
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 ## Quicksort
 |  |
@@ -201,6 +204,7 @@ A repo make to document my DSA journey and progress
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
@@ -211,4 +215,12 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [2706-buy-two-chocolates](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2706-buy-two-chocolates) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
