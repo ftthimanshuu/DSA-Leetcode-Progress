@@ -1,22 +1,13 @@
-import java.util.*;
 class Solution {
     public String removeStars(String s) {
-        ArrayDeque<Character> stack = new ArrayDeque<>();
-        for (char ch : s.toCharArray()) {
-            if (ch == '*') {
-                stack.pop();
+        StringBuilder c = new StringBuilder();
+        for (int i = 0; i < s.length(); i++) {
+            if (s.charAt(i) == '*') {
+                c.deleteCharAt(c.length() - 1);
             } else {
-                stack.push(ch);
+                c.append(s.charAt(i));
             }
         }
-
-        StringBuilder sb = new StringBuilder();
-        for (char ch : stack) {
-            sb.append(ch);
-        }
-
-        sb.reverse();
-
-        return sb.toString();
+        return c.toString();
     }
 }
