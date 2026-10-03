@@ -15,10 +15,12 @@ A repo make to document my DSA journey and progress
 | [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
+| [2390-removing-stars-from-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0020-valid-parentheses) |
+| [2390-removing-stars-from-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Math
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2390-removing-stars-from-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
