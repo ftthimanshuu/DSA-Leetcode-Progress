@@ -13,6 +13,7 @@ A repo make to document my DSA journey and progress
 | [0242-valid-anagram](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0387-first-unique-character-in-a-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2351-first-letter-to-appear-twice](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
@@ -20,6 +21,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2390-removing-stars-from-a-string](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2390-removing-stars-from-a-string) |
 ## Math
 |  |
@@ -220,6 +222,7 @@ A repo make to document my DSA journey and progress
 ## Greedy
 |  |
 | ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2706-buy-two-chocolates](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/2706-buy-two-chocolates) |
 ## Monotonic Queue
 |  |
@@ -229,4 +232,8 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
