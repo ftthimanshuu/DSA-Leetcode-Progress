@@ -1,15 +1,17 @@
 class Solution {
     public int minAddToMakeValid(String s) {
-        ArrayDeque<Character> stack = new ArrayDeque<>();
-        for (char ch : s.toCharArray()) {
-            if (stack.isEmpty()) {
-                stack.push(ch);
-            } else if (stack.peek() == '(' && ch == ')') {
-                stack.pop();
+        int open = 0, add = 0;
+        for (char c : s.toCharArray()) {
+            if (c == '(') {
+                open++;
             } else {
-                stack.push(ch);
+                if (open > 0) {
+                    open--;
+                } else {
+                    add++;
+                }
             }
         }
-        return stack.size();
+        return add + open;
     }
 }
