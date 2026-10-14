@@ -179,6 +179,7 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0577-employee-bonus](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0595-big-countries) |
 | [0626-exchange-seats](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0626-exchange-seats) |
