@@ -26,6 +26,7 @@ A repo make to document my DSA journey and progress
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0007-reverse-integer) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
@@ -238,4 +239,12 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
