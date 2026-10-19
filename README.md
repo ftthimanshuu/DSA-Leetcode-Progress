@@ -50,6 +50,7 @@ A repo make to document my DSA journey and progress
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0414-third-maximum-number) |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0977-squares-of-a-sorted-array) |
@@ -128,6 +129,7 @@ A repo make to document my DSA journey and progress
 | [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0349-intersection-of-two-arrays) |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -250,4 +252,8 @@ A repo make to document my DSA journey and progress
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0002-add-two-numbers) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
