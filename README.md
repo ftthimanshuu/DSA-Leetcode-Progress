@@ -44,6 +44,7 @@ A repo make to document my DSA journey and progress
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0287-find-the-duplicate-number) |
@@ -228,6 +229,7 @@ A repo make to document my DSA journey and progress
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0238-product-of-array-except-self) |
 | [0713-subarray-product-less-than-k](https://github.com/himanshulokhande26/DSA-Leetcode-Progress/tree/master/0713-subarray-product-less-than-k) |
 ## Greedy
 |  |
